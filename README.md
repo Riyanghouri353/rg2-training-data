@@ -1,5 +1,7 @@
 # rg-2 training data
 
+Version 2.0 (24 December 2026): the weakest 3,200 v1 records were replaced with richer, more realistic examples and 1,400 short answers enriched; median final-answer length rose from 186 to 433 characters and fictional example_rest tool calls fell from 92.9% to 63.2% of tool calls. See quality-report.md for before/after metrics and limitations.
+
 This release contains 10,000 synthetic conversations for a personal work assistant. The primary training source is the set of 20 UTF-8 JSONL files in [data](data). Each part contains 500 complete records. The [PDF report](rg2-training-data.pdf) summarizes coverage and shows example conversations.
 
 ## Coverage
@@ -18,7 +20,7 @@ This release contains 10,000 synthetic conversations for a personal work assista
 
 ## How to use the files
 
-1. Run `python3 validation.py` from the checkout with Python 3.10 or later. No packages or network access are needed. The default run checks every checksum and compares normalized prompts. The optional `--quick` flag skips only the trigram check.
+1. Run `python3 validation.py` from the checkout with Python 3.10 or later. No packages or network access are needed. It checks record counts, schema, duplicate prompts/finals, secret patterns, cashtag limits, DELETE approval flags, and manifest SHA-256 hashes.
 2. Read `data/part-001.jsonl` through `data/part-020.jsonl` in lexical order. Parse one JSON object per line. IDs run from `rg2-000001` through `rg2-010000`.
 3. Use the ordered `messages` for training. Preserve tool observations as inputs. Apply your trainer’s assistant loss mask to assistant responses and calls. Keep metadata, reviewer notes and top-level tool mirrors out of the prompt.
 4. Adapt the serialized calls to the target model’s chat template. See [schema.md](schema.md) for the call contract, approval semantics and preference exercises.
