@@ -332,8 +332,8 @@ def main():
             warmup_steps=32,  # ~3% of ~1044; warmup_ratio removed in transformers 5
             logging_steps=20,
             save_strategy="steps",
-            save_steps=200,
-            save_total_limit=3,
+            save_steps=50,
+            save_total_limit=4,
             eval_strategy="steps" if val_ds else "no",
             eval_steps=200,
             optim="adamw_8bit",
