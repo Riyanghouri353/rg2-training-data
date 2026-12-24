@@ -85,9 +85,13 @@ def output_dirs(env):
     if env == "colab":
         # Mount Drive so checkpoints survive disconnects (rg-1 lesson).
         try:
-            from google.colab import drive
+            # Drive must be mounted from a notebook cell first when this
+            # script runs as !python3 subprocess (no kernel handle here).
             if not Path("/content/drive/MyDrive").exists():
+                from google.colab import drive
                 drive.mount("/content/drive")
+            if not Path("/content/drive/MyDrive").exists():
+                raise RuntimeError("Drive not mounted; mount it in a cell first")
             base = Path("/content/drive/MyDrive/rg-2")
         except Exception as e:  # noqa: BLE001 - fall back, warn loudly
             log("WARNING: Drive mount failed (%s); using /content (lost on "
@@ -319,22 +323,13 @@ def main():
     from transformers import TrainingArguments
     from trl import SFTTrainer
 
-    trainer = SFTTrainer(
-        model=model,
-        tokenizer=tokenizer,
-        train_dataset=train_ds,
-        eval_dataset=val_ds,
-        dataset_text_field="text",
-        max_seq_length=MAX_SEQ,
-        dataset_num_proc=2,
-        packing=False,
-        args=TrainingArguments(
+    _targs = TrainingArguments(
             per_device_train_batch_size=2,
             gradient_accumulation_steps=8,  # effective batch 16
             num_train_epochs=args.epochs,
             learning_rate=1e-4,
             lr_scheduler_type="cosine",
-            warmup_ratio=0.03,
+            warmup_steps=32,  # ~3% of ~1044; warmup_ratio removed in transformers 5
             logging_steps=20,
             save_strategy="steps",
             save_steps=200,
@@ -348,8 +343,21 @@ def main():
             seed=SEED,
             output_dir=str(ckpt_dir),
             report_to="none",
-        ),
     )
+    try:
+        trainer = SFTTrainer(
+            model=model, tokenizer=tokenizer, train_dataset=train_ds,
+            eval_dataset=val_ds, dataset_text_field="text",
+            max_seq_length=MAX_SEQ, dataset_num_proc=2, packing=False,
+            args=_targs)
+    except TypeError as e:
+        log("SFTTrainer old kwargs rejected (%s); trying SFTConfig" % e)
+        from trl import SFTConfig
+        _cfg = SFTConfig(dataset_text_field="text", max_length=MAX_SEQ,
+                         packing=False, **_targs.to_dict())
+        trainer = SFTTrainer(model=model, processing_class=tokenizer,
+                             train_dataset=train_ds, eval_dataset=val_ds,
+                             args=_cfg)
 
     # Assistant-only loss if this unsloth build supports it.
     try:
