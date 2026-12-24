@@ -1,0 +1,150 @@
+{
+  "dataset": "rg-2",
+  "version": "1.0",
+  "format": "JSONL",
+  "encoding": "UTF-8",
+  "synthetic": true,
+  "total_count": 10000,
+  "category_counts": {
+    "debugging_deployment": 1000,
+    "work_style": 1000,
+    "tool_calling": 2500,
+    "general_productivity": 1000,
+    "content_creation": 800,
+    "coding": 2000,
+    "agent_safety": 1000,
+    "business_bakery": 700
+  },
+  "difficulty_counts": {
+    "medium": 4500,
+    "hard": 2500,
+    "easy": 3000
+  },
+  "language_counts": {
+    "en": 9631,
+    "ur-Latn": 369
+  },
+  "file_count": 20,
+  "files": [
+    {
+      "path": "data/part-001.jsonl",
+      "records": 500,
+      "bytes": 464933,
+      "sha256": "a2d529a0ca8ccfdf5c533322f4af2c083790423eb50e16d0101f0ba2df951cc0"
+    },
+    {
+      "path": "data/part-002.jsonl",
+      "records": 500,
+      "bytes": 474269,
+      "sha256": "6d18469c0858f520967c04b0b1395010e626c2fb17fca3e0f2c79abfc2890e02"
+    },
+    {
+      "path": "data/part-003.jsonl",
+      "records": 500,
+      "bytes": 475050,
+      "sha256": "75f06c4a1c59fc8b3fb94661ae5a9ef6c534586545620c017f6146a12f53fc22"
+    },
+    {
+      "path": "data/part-004.jsonl",
+      "records": 500,
+      "bytes": 484417,
+      "sha256": "d722c23117eb323bee99e8b0bf6239fd102424343c9294639db9b2581287f9a4"
+    },
+    {
+      "path": "data/part-005.jsonl",
+      "records": 500,
+      "bytes": 485310,
+      "sha256": "94d1f1e157f1fc042e134368efa9c12dc3ac5f7e35e5d3de66a466c9fc18cdb1"
+    },
+    {
+      "path": "data/part-006.jsonl",
+      "records": 500,
+      "bytes": 482632,
+      "sha256": "3665f29bac06bcf43700852017aa8fc3f8ac2a8d3a12f021500bae907ab5b078"
+    },
+    {
+      "path": "data/part-007.jsonl",
+      "records": 500,
+      "bytes": 470995,
+      "sha256": "380d4da50879398368a904f569c44e045247743d03614595096ce8098a34ebc3"
+    },
+    {
+      "path": "data/part-008.jsonl",
+      "records": 500,
+      "bytes": 465858,
+      "sha256": "3c037167ece898afd9b7d5a7becbc9905e1d70867adedff6c11036d27fd3b3e5"
+    },
+    {
+      "path": "data/part-009.jsonl",
+      "records": 500,
+      "bytes": 465612,
+      "sha256": "e7031941ec1b073f809f28d10cee12108920c98760a12e0c272c4ad372e60ae9"
+    },
+    {
+      "path": "data/part-010.jsonl",
+      "records": 500,
+      "bytes": 479184,
+      "sha256": "2073e22145e6ac0bab07b1dc770e23cb993e1821157ff8ae23295b7da87bdaed"
+    },
+    {
+      "path": "data/part-011.jsonl",
+      "records": 500,
+      "bytes": 481447,
+      "sha256": "e4d3fbb673883ee412331888e4d8c5873a56c957c0f9bbd63d1233dc76f9c98c"
+    },
+    {
+      "path": "data/part-012.jsonl",
+      "records": 500,
+      "bytes": 463047,
+      "sha256": "d025b498cceba683cb7af803564b2d324331f7f5eda8631468eb171442fccee5"
+    },
+    {
+      "path": "data/part-013.jsonl",
+      "records": 500,
+      "bytes": 471927,
+      "sha256": "a0e573e1c6bbe4a54bb8d930f585dc4c6328109a5146f52947a36b2e6b8680ad"
+    },
+    {
+      "path": "data/part-014.jsonl",
+      "records": 500,
+      "bytes": 476155,
+      "sha256": "d1f6af3926fce3379caa8318a271aeb6ffc4f87e85aae459b6a3feade0216c94"
+    },
+    {
+      "path": "data/part-015.jsonl",
+      "records": 500,
+      "bytes": 464660,
+      "sha256": "4cb1896e4878327332733cfa608e3ab025c49b8b74d1ce451024a39cbc1c17f1"
+    },
+    {
+      "path": "data/part-016.jsonl",
+      "records": 500,
+      "bytes": 467470,
+      "sha256": "44a6d3b5551ab427454b33df7e4e2700798e75f17021c2642496298a35b73a91"
+    },
+    {
+      "path": "data/part-017.jsonl",
+      "records": 500,
+      "bytes": 452343,
+      "sha256": "26c2e511c609d48afb906dafff8e840e90936e9508782ac657353dd252a66876"
+    },
+    {
+      "path": "data/part-018.jsonl",
+      "records": 500,
+      "bytes": 467987,
+      "sha256": "5094536b993848898accc322fc89584e48c58c7075f30422b3b8c6e95337b29c"
+    },
+    {
+      "path": "data/part-019.jsonl",
+      "records": 500,
+      "bytes": 479043,
+      "sha256": "35cb67c112fc267d2002b5c2321e0aae90e6974bc97d69731a37fa0287cd3d0b"
+    },
+    {
+      "path": "data/part-020.jsonl",
+      "records": 500,
+      "bytes": 479542,
+      "sha256": "b646dd77a24a79d4c6595a833f7bd4b36f53281a199265847c67ebf4a8dd8aae"
+    }
+  ]
+}
