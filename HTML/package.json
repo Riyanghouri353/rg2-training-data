@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "type": "module",
+  "name": "rg2-html-curriculum",
+  "version": "1.0.0",
+  "scripts": {
+    "validate": "node validate.mjs",
+    "check:syntax": "node check.mjs",
+    "check:logic": "node check-logic.mjs",
+    "check:dom": "node check-dom.mjs"
+  },
+  "devDependencies": {
+    "parse5": "7.3.0",
+    "css-tree": "3.1.0",
+    "jsdom": "26.1.0"
+  }
+}
