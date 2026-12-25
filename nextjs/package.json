@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "name": "rg2-nextjs-curriculum",
+  "version": "1.0.0",
+  "scripts": {
+    "validate": "node validate.mjs",
+    "check:syntax": "node check.mjs",
+    "check:fixtures": "node --test --test-reporter=dot test-fixtures.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

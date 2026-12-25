@@ -1,0 +1,820 @@
+{
+  "version": 1,
+  "target": "Next.js 15 App Router / React 19",
+  "total_records": 50000,
+  "families": 100,
+  "scenarios": 500,
+  "synthetic": true,
+  "files": [
+    {
+      "path": "data/part-001.jsonl",
+      "records": 500,
+      "family": "nextjs-dynamic-detail",
+      "sha256": "38b667228443787a89672b460b09ae5478a5c3b20edeee1fec9962d10b2b9be6",
+      "git_blob_sha1": "0f5b88db9708fc410f5a5fa81e008e0ba11126b4",
+      "bytes": 736486
+    },
+    {
+      "path": "data/part-002.jsonl",
+      "records": 500,
+      "family": "nextjs-server-search",
+      "sha256": "80a9e16f26dc36149a3b5a73cd8fe75163ed939bacc4a5cdaea14ebacd64f007",
+      "git_blob_sha1": "64c11a86b4b07fa8950a7e7c2fafe9ec77647c57",
+      "bytes": 790472
+    },
+    {
+      "path": "data/part-003.jsonl",
+      "records": 500,
+      "family": "nextjs-static-params",
+      "sha256": "9ec949985ab5139f9ba58c5165fa74d79ca816beb553aaec2ad84f2a57719110",
+      "git_blob_sha1": "8ac03477929fec39aeeba9a33c216a4ed8b9f721",
+      "bytes": 755729
+    },
+    {
+      "path": "data/part-004.jsonl",
+      "records": 500,
+      "family": "nextjs-segment-layout",
+      "sha256": "a1a46dd45241bf4115002150153559a04a085b9c5b4dadb2d1d0a3e3e90ea878",
+      "git_blob_sha1": "15def86f239339a2f17625ea629d1a46753dfac0",
+      "bytes": 816257
+    },
+    {
+      "path": "data/part-005.jsonl",
+      "records": 500,
+      "family": "nextjs-route-group",
+      "sha256": "986b1298d71ef4dab099cd5350a7965996ac677625e93332c5c2e7d87599ddf1",
+      "git_blob_sha1": "7380bdf7c11d97045ddb73dc259431e640c0a2e3",
+      "bytes": 652472
+    },
+    {
+      "path": "data/part-006.jsonl",
+      "records": 500,
+      "family": "nextjs-catch-all",
+      "sha256": "e15eae0355e698e1f35027fb58d47cea02250023ca5500aee24184f19f517714",
+      "git_blob_sha1": "723d2f69971dab8389047782fefc5f2d8126ecf1",
+      "bytes": 636715
+    },
+    {
+      "path": "data/part-007.jsonl",
+      "records": 500,
+      "family": "nextjs-optional-catch-all",
+      "sha256": "14c2faa3bd5b9b4c048589eb57b43c999b993649bcf9b418af192e2150723942",
+      "git_blob_sha1": "fa51ec3e895cbbe233d933d2fc2db310373664d3",
+      "bytes": 620472
+    },
+    {
+      "path": "data/part-008.jsonl",
+      "records": 500,
+      "family": "nextjs-loading-ui",
+      "sha256": "0bf3fa03e9ef09e4b261c88dacc6dcc24b9d1d74c00e87590b0552567a5c8d77",
+      "git_blob_sha1": "2841f99834dbd4042d27a73fd116366a7ea7d75e",
+      "bytes": 622958
+    },
+    {
+      "path": "data/part-009.jsonl",
+      "records": 500,
+      "family": "nextjs-segment-error",
+      "sha256": "e91edea9b0c1600039226feedf40751767c44e0bc4366117bd02879ea2c67aca",
+      "git_blob_sha1": "547c957f8b1ada6d0104f1a043693ff1053d4f23",
+      "bytes": 645958
+    },
+    {
+      "path": "data/part-010.jsonl",
+      "records": 500,
+      "family": "nextjs-custom-not-found",
+      "sha256": "559f0228e686f828aa0c3ae706e0e6eabd09b5fb67e61dbf60b06ac96143c227",
+      "git_blob_sha1": "215f569c705911400d5c06eef88c09279a32dc2f",
+      "bytes": 605215
+    },
+    {
+      "path": "data/part-011.jsonl",
+      "records": 500,
+      "family": "nextjs-metadata",
+      "sha256": "47d06b54036d4104f48a36647e98718b9c93b720e1e0ee2e611099a91e385051",
+      "git_blob_sha1": "1f9034ec91a8123ee63d46a2ec6161034e6aac92",
+      "bytes": 629229
+    },
+    {
+      "path": "data/part-012.jsonl",
+      "records": 500,
+      "family": "nextjs-dynamic-metadata",
+      "sha256": "d6e9be1b22040e5e6a5c3433a2aaa01306b0c2652100978c7d2bea4b86192a54",
+      "git_blob_sha1": "f9709576ff8e8d1272f5d981674b473755fbe534",
+      "bytes": 763715
+    },
+    {
+      "path": "data/part-013.jsonl",
+      "records": 500,
+      "family": "nextjs-sitemap",
+      "sha256": "c9241d630a1780406e684b89f356efb88ebaec8d19942f9784bc91e03b714416",
+      "git_blob_sha1": "147fbaaa1087c4cd6470c9011c4b17c62de2b173",
+      "bytes": 633215
+    },
+    {
+      "path": "data/part-014.jsonl",
+      "records": 500,
+      "family": "nextjs-robots",
+      "sha256": "bfca395700890f9808e66b70a8fad21cbeb50125610a7970371a98caef566176",
+      "git_blob_sha1": "c4481d11fea8d2ee62d9e6f9623a528c38fdf236",
+      "bytes": 608458
+    },
+    {
+      "path": "data/part-015.jsonl",
+      "records": 500,
+      "family": "nextjs-redirect-legacy",
+      "sha256": "6267afc83a569abc7189906a6ac956f6f9c2f3816ea65d5c0cdfe24cde857f6d",
+      "git_blob_sha1": "ef1e856dae8e68dadfc9874313f31abac18bffd7",
+      "bytes": 567215
+    },
+    {
+      "path": "data/part-016.jsonl",
+      "records": 500,
+      "family": "nextjs-route-rewrite",
+      "sha256": "945724d0becb2cd390e7d2d0fe4e86b5b42f527ee3befc05e3aa447edebd01a7",
+      "git_blob_sha1": "3006f819221ae1e864a5d87113ad4e9ca5ee3ee3",
+      "bytes": 566715
+    },
+    {
+      "path": "data/part-017.jsonl",
+      "records": 500,
+      "family": "nextjs-parallel-fetch",
+      "sha256": "975b5bb885ae3be8423880b3a7f7df9ba6bb2318026feaacd69e2f79ff6f9260",
+      "git_blob_sha1": "146e9e7a9896f9f4b73a10019ca2f3f63f1c3906",
+      "bytes": 806472
+    },
+    {
+      "path": "data/part-018.jsonl",
+      "records": 500,
+      "family": "nextjs-stream-panel",
+      "sha256": "75492730bf481705a6d1a769b2e923f6e7fe5ad498843ff12546bb89245a89e8",
+      "git_blob_sha1": "afbbab7f342d28c2f8efebc72270562a73f22f98",
+      "bytes": 756715
+    },
+    {
+      "path": "data/part-019.jsonl",
+      "records": 500,
+      "family": "nextjs-public-isr",
+      "sha256": "094fdcc89ffaf92d455eca864750de96b4021650b392f7f0b8f4b0aa0c974b51",
+      "git_blob_sha1": "782d28e6399d7624b9dfcb3ff5ce2189296482ee",
+      "bytes": 754572
+    },
+    {
+      "path": "data/part-020.jsonl",
+      "records": 500,
+      "family": "nextjs-fresh-fetch",
+      "sha256": "332e9e3abdc9b1787909f7b1afc82740a05851f2dd08e9578b5b096bb76d5e1d",
+      "git_blob_sha1": "ec4b83252d9c1b6c58168fd40c91c5919a3a5ab9",
+      "bytes": 727715
+    },
+    {
+      "path": "data/part-021.jsonl",
+      "records": 500,
+      "family": "nextjs-json-list-handler",
+      "sha256": "50faa92be095d98f8f6dbeb83afbc8796604c7e40fd44e944dd637129aa17d38",
+      "git_blob_sha1": "337fbf2f88aae615a9298d79fac6c704135742d5",
+      "bytes": 593472
+    },
+    {
+      "path": "data/part-022.jsonl",
+      "records": 500,
+      "family": "nextjs-json-detail-handler",
+      "sha256": "232e1a96e1e5fe8b80532d49ef5d463ab70bcca8cca07e013bb2d041f26709ba",
+      "git_blob_sha1": "2554191c855fbed22fef9c67b27af47b74becc89",
+      "bytes": 677986
+    },
+    {
+      "path": "data/part-023.jsonl",
+      "records": 500,
+      "family": "nextjs-query-pagination",
+      "sha256": "0b39e6a6abe8ff57d2d986a7e459d380c7ecb7386efdb370b85e5d2a2e44aa04",
+      "git_blob_sha1": "c9937a3de92c6a5f3013bbbfe2e0edb04d74e53e",
+      "bytes": 741932
+    },
+    {
+      "path": "data/part-024.jsonl",
+      "records": 500,
+      "family": "nextjs-cursor-pagination",
+      "sha256": "1c4c654e86f502c4953b44de2604450180e58f349c33b05534226d55e189ef8a",
+      "git_blob_sha1": "dd6f17a68e0197f2367032161d3f4620fcd446fb",
+      "bytes": 764282
+    },
+    {
+      "path": "data/part-025.jsonl",
+      "records": 500,
+      "family": "nextjs-validated-json",
+      "sha256": "d3acd125789a7688c0c901f2b8cb2c413e9463dddef37578138ccfe530e22c30",
+      "git_blob_sha1": "8fc954d62833143d8f5151e7db4c8c34037888a8",
+      "bytes": 907667
+    },
+    {
+      "path": "data/part-026.jsonl",
+      "records": 500,
+      "family": "nextjs-etag-response",
+      "sha256": "7e91d0be190a49583dd869026971e6daa6f760afebfc11490e815b0840d74f65",
+      "git_blob_sha1": "7afd5d0801808e35c27a7eef103cd4317da4facc",
+      "bytes": 871721
+    },
+    {
+      "path": "data/part-027.jsonl",
+      "records": 500,
+      "family": "nextjs-csv-export",
+      "sha256": "df3ed79823be921eccbcc26216fbf3cfa2c0e3caa1f95a784c1a84e71562b735",
+      "git_blob_sha1": "05c6b925ec3edef7117cba0fa4255aad9b75f4d2",
+      "bytes": 777791
+    },
+    {
+      "path": "data/part-028.jsonl",
+      "records": 500,
+      "family": "nextjs-head-support",
+      "sha256": "9e62f61513da39f2800170ea1157e5608400a7b34f931879f44fb455a62737d4",
+      "git_blob_sha1": "2f184a30ba6c3e239ade4859efe28bc9e1c31bca",
+      "bytes": 623028
+    },
+    {
+      "path": "data/part-029.jsonl",
+      "records": 500,
+      "family": "nextjs-request-id",
+      "sha256": "879b70a80b1d8b55377448ec7cde158504edd6f753d5c02ea767ab93d9c470f5",
+      "git_blob_sha1": "e698f3855aad8db13be37c5a4ece03fbcc3dd235",
+      "bytes": 616528
+    },
+    {
+      "path": "data/part-030.jsonl",
+      "records": 500,
+      "family": "nextjs-content-negotiation",
+      "sha256": "175fd5663931bfc4495f2bc48a39c70ece600e4a5a780ddd8f145580cc660c4c",
+      "git_blob_sha1": "6810b8098650de298cd1faa45792a465b2630ae4",
+      "bytes": 711715
+    },
+    {
+      "path": "data/part-031.jsonl",
+      "records": 500,
+      "family": "nextjs-api-timeout",
+      "sha256": "dc845168ef86761e53b2ebe3f414dffbb56e154b205d9cf4cd16f7e52cb7eb21",
+      "git_blob_sha1": "3c52eedbb9e229af6f264ed6c39456d712a0d743",
+      "bytes": 793958
+    },
+    {
+      "path": "data/part-032.jsonl",
+      "records": 500,
+      "family": "nextjs-cors-allowlist",
+      "sha256": "5c45b4dfc01242c5a029552b5c6c4366b3b4474859f199fb1d7566200af4bdfe",
+      "git_blob_sha1": "6743f806b6785ac5d26610edf1141614be5fbc7d",
+      "bytes": 803958
+    },
+    {
+      "path": "data/part-033.jsonl",
+      "records": 500,
+      "family": "nextjs-stream-jsonlines",
+      "sha256": "ad76d7870814e9a4b29a416c9d206900590fd532a75bae50146d64bbbc4d22f7",
+      "git_blob_sha1": "9e0e07479ffa8d8e6e1648acb603616503b48aa5",
+      "bytes": 710408
+    },
+    {
+      "path": "data/part-034.jsonl",
+      "records": 500,
+      "family": "nextjs-range-filter-route",
+      "sha256": "fa582be4d38f4e3da937c2f37c55aedfdf6f247b47ec08ef766887d43d88601c",
+      "git_blob_sha1": "26fef0f8ed2d60cd3adcb0153b8df5f42d96e158",
+      "bytes": 723118
+    },
+    {
+      "path": "data/part-035.jsonl",
+      "records": 500,
+      "family": "nextjs-formdata-preview",
+      "sha256": "a4a93fe63b97fb75de4588c08a4946e668be229914c5036080d2d7d59b128663",
+      "git_blob_sha1": "cad1fa7864bda309b93fc3fa6db0e8c8d512b426",
+      "bytes": 690249
+    },
+    {
+      "path": "data/part-036.jsonl",
+      "records": 500,
+      "family": "nextjs-server-action-preview",
+      "sha256": "69140a7b33dd0795c6b8077475edcccc6d11f3d0c9b9ecf5ba8b026fb7427fc5",
+      "git_blob_sha1": "1a03f1b9a8d8f2ae89867586a39a47e2702140bf",
+      "bytes": 1021892
+    },
+    {
+      "path": "data/part-037.jsonl",
+      "records": 500,
+      "family": "nextjs-cookie-preference",
+      "sha256": "ff1ed119f4b5a897eb29726fd83d17e282ac5eb951603a9d8694af7dd2b7e840",
+      "git_blob_sha1": "462b43d7e2d1ec92fece5b9a34715125ffff88c4",
+      "bytes": 867729
+    },
+    {
+      "path": "data/part-038.jsonl",
+      "records": 500,
+      "family": "nextjs-server-header",
+      "sha256": "f1ff60748c7f4980cd7c08a33a7cb441dbc952eedc9cdd0418622aac88b5a800",
+      "git_blob_sha1": "1251586f96a0791f82dc0d79cdd495d19945cd26",
+      "bytes": 697958
+    },
+    {
+      "path": "data/part-039.jsonl",
+      "records": 500,
+      "family": "nextjs-secret-server-only",
+      "sha256": "eca6183a2a64df4ae6edb91ccc67d2909d54314b6c6c14a43dd47cf4ab70e6e1",
+      "git_blob_sha1": "ef61c4c724e2d930eb1395c5a85c1a4a90af2ff1",
+      "bytes": 897472
+    },
+    {
+      "path": "data/part-040.jsonl",
+      "records": 500,
+      "family": "nextjs-invalidate-public-cache",
+      "sha256": "e1861b437fd0d8331d5be987451d06ebf13ec8e54f50c995793c9285d477dd2d",
+      "git_blob_sha1": "423c8c8c90aeb15250f59d4d367bbb9ae72023d9",
+      "bytes": 873715
+    },
+    {
+      "path": "data/part-041.jsonl",
+      "records": 500,
+      "family": "nextjs-client-filter",
+      "sha256": "dab2d682e5eb65d3cef903c7a18d5a0cfeb0ef2e2168d392b5e588deaf99e166",
+      "git_blob_sha1": "6d92a79c3624973514ed0704062bb4e2b650e4dd",
+      "bytes": 780972
+    },
+    {
+      "path": "data/part-042.jsonl",
+      "records": 500,
+      "family": "nextjs-sort-table",
+      "sha256": "38c7164dbc85ac69a9cea4a42ff5735b8be481b66fc759e688af1129d1db6b48",
+      "git_blob_sha1": "1c1be35f3d7bc5cd3144bcdad9e1ab20e20fabdf",
+      "bytes": 831735
+    },
+    {
+      "path": "data/part-043.jsonl",
+      "records": 500,
+      "family": "nextjs-selection",
+      "sha256": "1b114f99e9c8de7c86791e98094d5a2c64c415a7ac717ca80d1c7b0d57ac74c4",
+      "git_blob_sha1": "44468b650beffe213e0a37128aded077479e7b40",
+      "bytes": 771758
+    },
+    {
+      "path": "data/part-044.jsonl",
+      "records": 500,
+      "family": "nextjs-debounced-search",
+      "sha256": "c572666cc4b0a67230dd1a4b802e0aba1c3a087fe2ef1f41025687d9d379eb9c",
+      "git_blob_sha1": "6a29c309186f3df13e6aadc2075de13bdc267def",
+      "bytes": 1018715
+    },
+    {
+      "path": "data/part-045.jsonl",
+      "records": 500,
+      "family": "nextjs-url-search-controls",
+      "sha256": "30d7493d01b5c712d3e639e9c93ab00794e470237f13f25533676d2c25bb6bb2",
+      "git_blob_sha1": "5005e0458fec483bde0cd73069056970e3beeec9",
+      "bytes": 825458
+    },
+    {
+      "path": "data/part-046.jsonl",
+      "records": 500,
+      "family": "nextjs-client-pagination",
+      "sha256": "f1ca2c36c98b184873b299127c79389cedd3d1eb3e92427962147f3c0364c8bd",
+      "git_blob_sha1": "c4f3d7c3aee2313a2fb04abad18e48e27eb5fa80",
+      "bytes": 773676
+    },
+    {
+      "path": "data/part-047.jsonl",
+      "records": 500,
+      "family": "nextjs-accessible-tabs",
+      "sha256": "24e6fd9b2df29f07298b544750131e5f53f94ce9a192a39f4b44655fba7479d6",
+      "git_blob_sha1": "e6108dda27418bfedae8cf33e277bbef4837554d",
+      "bytes": 821472
+    },
+    {
+      "path": "data/part-048.jsonl",
+      "records": 500,
+      "family": "nextjs-native-dialog",
+      "sha256": "1e0053f089bb359fb12ee241ce8bc0094bee75d95b3fb466a93384beeffeb7a9",
+      "git_blob_sha1": "3db2e7b381e3bfa23d1bb16e49652b16874aa826",
+      "bytes": 745972
+    },
+    {
+      "path": "data/part-049.jsonl",
+      "records": 500,
+      "family": "nextjs-disclosure",
+      "sha256": "2a913f99a573bf559b9b604780fce0e2f9debef3f570a467d24d6b8f1f4fc190",
+      "git_blob_sha1": "1a32cb4c1c42d286ea0d35d62dea55077775f375",
+      "bytes": 579721
+    },
+    {
+      "path": "data/part-050.jsonl",
+      "records": 500,
+      "family": "nextjs-responsive-grid",
+      "sha256": "503cb7a1420f37fd9fdf10ce09aa55589732d0e5fe5866888fcbdefc203b7673",
+      "git_blob_sha1": "ccc29b3b1c69ace026834206c178241e5dff73d6",
+      "bytes": 783972
+    },
+    {
+      "path": "data/part-051.jsonl",
+      "records": 500,
+      "family": "nextjs-format-number",
+      "sha256": "4365bad3817b8a89d1651d4e0a3e08b8120ab89deedb0003fb5a22fd4cf271e0",
+      "git_blob_sha1": "3024bafceba40237e3a7928b4a0011b1ab3e1207",
+      "bytes": 623212
+    },
+    {
+      "path": "data/part-052.jsonl",
+      "records": 500,
+      "family": "nextjs-locale-time",
+      "sha256": "fe9105cbdb945bcbfa2d5fb96ede531f30b8c6b732e0770f871919dd4d84f0a0",
+      "git_blob_sha1": "ed238912c4165ce8abef028bfe92705b8eb1a4ab",
+      "bytes": 659458
+    },
+    {
+      "path": "data/part-053.jsonl",
+      "records": 500,
+      "family": "nextjs-copy-reference",
+      "sha256": "2ee2e2444a3aed09798092a437c44afa15441622ef09943cf20c202787edb364",
+      "git_blob_sha1": "74d4e1fb4705fd0ac78c94eab1597443d05e9dec",
+      "bytes": 709458
+    },
+    {
+      "path": "data/part-054.jsonl",
+      "records": 500,
+      "family": "nextjs-local-view-preference",
+      "sha256": "3f024ac8f8e907a4f22c002d7d64e5c5b4a33274127c4be5447facf2ccae1496",
+      "git_blob_sha1": "31f342412a56a0260eba16be7225c074f3f25c8a",
+      "bytes": 762715
+    },
+    {
+      "path": "data/part-055.jsonl",
+      "records": 500,
+      "family": "nextjs-form-number-preview",
+      "sha256": "55ef22985b8d414e1f4d88a5bc1c845ef4e9e3e2a4885c897817af5c53eb7975",
+      "git_blob_sha1": "39a4b3dc1b8d8fb6b7ffa973b0fd8e47ba0b3853",
+      "bytes": 730757
+    },
+    {
+      "path": "data/part-056.jsonl",
+      "records": 500,
+      "family": "nextjs-optimistic-local-list",
+      "sha256": "b04e34227861a535796c9ffe1bc536b2ec7d2b35b54b001a7d44bbcf990309d0",
+      "git_blob_sha1": "1eba8cbe4159af6405a4860304f0165234d603bf",
+      "bytes": 814657
+    },
+    {
+      "path": "data/part-057.jsonl",
+      "records": 500,
+      "family": "nextjs-fetch-retry-ui",
+      "sha256": "5af647169283e1da6dd18eea230f499d580c98d425ebbbc86b87a678bf5359d5",
+      "git_blob_sha1": "472b1637cc0ad6e7695f9a96d13effce42c7edd0",
+      "bytes": 976215
+    },
+    {
+      "path": "data/part-058.jsonl",
+      "records": 500,
+      "family": "nextjs-image-sizing",
+      "sha256": "172c4e8545b804b4677c81d3b497c83c00cf49e48a83f2caeb4af2efc7795aa2",
+      "git_blob_sha1": "c7d786e84c309f658ae50fe5ff86ca22bd4ac890",
+      "bytes": 695369
+    },
+    {
+      "path": "data/part-059.jsonl",
+      "records": 500,
+      "family": "nextjs-safe-external-link",
+      "sha256": "d243e5be2e4e9e291554dc99d5819c69f913f64449a61324cca33ffa7b5619a6",
+      "git_blob_sha1": "d367e72374bdbe6a4d305ec553960774dfcd8190",
+      "bytes": 727958
+    },
+    {
+      "path": "data/part-060.jsonl",
+      "records": 500,
+      "family": "nextjs-keyboard-shortcut",
+      "sha256": "f175673ccfa720afb4ea166c47e1d83284f8430959cea0758516f0203154f626",
+      "git_blob_sha1": "4008cbcb1bf21344011b9180967e2e9a546e7f75",
+      "bytes": 810958
+    },
+    {
+      "path": "data/part-061.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-page-bounds",
+      "sha256": "ff948bf56eb3352660e2ae07f8d9dee6e0f23716ff4786077f5a3c6fd7d6ab35",
+      "git_blob_sha1": "dcd7912e248efa409bed78d33b9901cd913ef7a4",
+      "bytes": 925497
+    },
+    {
+      "path": "data/part-062.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-dedupe",
+      "sha256": "83c14fe33d345c96d4bbe3e47de62ed13824675952ce022a289d53048a4e86b3",
+      "git_blob_sha1": "81c41589d6023972921d68b30e49ab797d1938a2",
+      "bytes": 847990
+    },
+    {
+      "path": "data/part-063.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-integer-total",
+      "sha256": "5e82070340d18d0027ece0fd2896c152848524115979f86840c3a61b19f11b07",
+      "git_blob_sha1": "4868d7aa914adaa06dbfbadd9e3bebf1a80d9c77",
+      "bytes": 876166
+    },
+    {
+      "path": "data/part-064.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-capacity",
+      "sha256": "7db1c77cf918f680a9da7a13ccf310f8096105157d8574c2cc33a573e7cff2d4",
+      "git_blob_sha1": "478a4f084adbe71cced010dcd005e3ae8817bab7",
+      "bytes": 859014
+    },
+    {
+      "path": "data/part-065.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-stable-sort",
+      "sha256": "414b896738a81b710174e8844af275d2fefbef18db906c6e918e3f35166cd1ff",
+      "git_blob_sha1": "cea8561e229b30ff2d2962f5a5a9f6713915ab30",
+      "bytes": 746739
+    },
+    {
+      "path": "data/part-066.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-status-counts",
+      "sha256": "fdb5dcbed4637d10ed1c1041104110eeff59d6605447870cb5d31c756cdcef1c",
+      "git_blob_sha1": "e3f41f983ab88e0a579e4ef872189350bc41c9e7",
+      "bytes": 807015
+    },
+    {
+      "path": "data/part-067.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-interval-overlap",
+      "sha256": "a3e5c4e92c4e74abeb9a3941672f503270f603754f28e1d5666cea625e5035dd",
+      "git_blob_sha1": "a822df475fe0293f74bfeac3f885168a4546d55d",
+      "bytes": 801773
+    },
+    {
+      "path": "data/part-068.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-transition",
+      "sha256": "b635dd462a8b926bf06daa2e2128679f481429faa15e4ab39bbed504c82f768f",
+      "git_blob_sha1": "15df73c57c5df0b2a04249d6595d3739c4667cc7",
+      "bytes": 911972
+    },
+    {
+      "path": "data/part-069.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-slugs",
+      "sha256": "681e1cdf6085b4a79ececb9cea0d2ff058f1bbb94b9f6fda138d20d82dff3179",
+      "git_blob_sha1": "1a23061e4ec68f2db0d208d669d2c6852bc74b6b",
+      "bytes": 833907
+    },
+    {
+      "path": "data/part-070.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-safe-return-url",
+      "sha256": "1cc64ff39b4fcfcf98355ca78165cffc5d9ee61d0f7333dea8c5aadf70ec4345",
+      "git_blob_sha1": "99a578d7bd6ccbf88bd978650fce7ba40cd2af9a",
+      "bytes": 993757
+    },
+    {
+      "path": "data/part-071.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-parse-filter",
+      "sha256": "4094d4c5c6039cab600bea8011e9c793a2362803809551f905c04845bfa37dbc",
+      "git_blob_sha1": "15d4f683be38c4d445228bd3065dbdbb8b876744",
+      "bytes": 882657
+    },
+    {
+      "path": "data/part-072.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-required-fields",
+      "sha256": "06a42177e22359b0cdcf10f90727cd68b1c6a9c3571b59dd1aba8de92f69eb37",
+      "git_blob_sha1": "b725064169a2d55e333885c4e7534a5da5ac211d",
+      "bytes": 973468
+    },
+    {
+      "path": "data/part-073.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-percent-progress",
+      "sha256": "fb11675b34b537d7a367e82bdaf62eaf5e58df9c1e4d3cd91f08f5393a680cab",
+      "git_blob_sha1": "215abefa1ddafbae6e2cbbddf786852134f4ed96",
+      "bytes": 766226
+    },
+    {
+      "path": "data/part-074.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-group-days",
+      "sha256": "68443be0c53be3a182146ffcd35d6191725d832d56241a1b3835cfbac9408a54",
+      "git_blob_sha1": "fe64e2d9b19e30ee2facf80c649bb8e43b68fa6c",
+      "bytes": 958215
+    },
+    {
+      "path": "data/part-075.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-range-label",
+      "sha256": "ee14e83fb2418f8ba1cce4ecf6a5883dffb45fc108d4dd4e69fc2d28c13d7df5",
+      "git_blob_sha1": "eaee9675fd432c5c344a9245b574a0c891373c77",
+      "bytes": 829137
+    },
+    {
+      "path": "data/part-076.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-chunk",
+      "sha256": "799248b883da11bb3f61da840105575bdcbea82b2810311e95fa24d445bd5036",
+      "git_blob_sha1": "a0b238e76243458f9da437d2d0d77c6ac72af74d",
+      "bytes": 774715
+    },
+    {
+      "path": "data/part-077.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-histogram",
+      "sha256": "3934e942f58b27e82474ad4fe19d1c440f1d7594d2180d68e810fe0c1fd52a49",
+      "git_blob_sha1": "51e8f3060a6aa82a4e2eba83d7c71ee589e41f50",
+      "bytes": 756945
+    },
+    {
+      "path": "data/part-078.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-pk-discount",
+      "sha256": "db2ccad4be5803967c1835b4d51c8284679c64a377edc3a932b7fb26faf2a584",
+      "git_blob_sha1": "f75094b28949be6f092a902cd1d4a4491aa44c22",
+      "bytes": 838802
+    },
+    {
+      "path": "data/part-079.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-compare-version",
+      "sha256": "57da5bc786ef301022ccd004fde8c1b0883b2f3739e48faca41df148832bcfa1",
+      "git_blob_sha1": "b97541713a591780459a0ccaebea3199a45d2460",
+      "bytes": 938717
+    },
+    {
+      "path": "data/part-080.jsonl",
+      "records": 500,
+      "family": "nextjs-logic-bounded-retry",
+      "sha256": "604a6f9e558b5c479ea98491bdd479a477695fb0ff8bfc5ece6328d7b069cb45",
+      "git_blob_sha1": "a042ea82bad455bee4f71f059a917f8623f0add1",
+      "bytes": 927215
+    },
+    {
+      "path": "data/part-081.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-async-params",
+      "sha256": "32ae3b1068b74f18c16b11ce38d83a9c2634d76de331a0aafd1dc17d9ea80a8d",
+      "git_blob_sha1": "f03629e6045e71ecfc3cae20817740a8b3e85aa6",
+      "bytes": 638472
+    },
+    {
+      "path": "data/part-082.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-async-search-params",
+      "sha256": "51ab1a949a8a705ce5f59ff2616dc4b64f1176c0362bbbf28025169fa9bf0168",
+      "git_blob_sha1": "35a38899811438278e5e6361d900b72af354ac6a",
+      "bytes": 648179
+    },
+    {
+      "path": "data/part-083.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-client-hook-boundary",
+      "sha256": "47b34fd991faa7fe3a8069b9271d6bf5ee5f831135da2e420f4e86b30571e0dc",
+      "git_blob_sha1": "592dac899c82e2fb510f885389b4b9577f4b98d0",
+      "bytes": 715739
+    },
+    {
+      "path": "data/part-084.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-hydration-date",
+      "sha256": "ec322bb1c1fee2dc8fcdf445b6daf8ad312bdfedb0c3948b6f1ae23a8c15cacf",
+      "git_blob_sha1": "3ca791e85f24b61e5e00468faa6bb5fc87b1cd11",
+      "bytes": 695458
+    },
+    {
+      "path": "data/part-085.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-browser-global",
+      "sha256": "d8a5f7a6670e01f62aeae815db0f90ba689450305740481eb8fee819ddb8ccf0",
+      "git_blob_sha1": "90047c7cf10df8c54de8172567f0a345935e172b",
+      "bytes": 731458
+    },
+    {
+      "path": "data/part-086.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-effect-loop",
+      "sha256": "8043f55758c06e0f60582f64e8686b9d610908a97448dfb4e12400dd4a295c3b",
+      "git_blob_sha1": "47d3e49e18620dfaba11f7bc1a60227dd45b37ea",
+      "bytes": 739215
+    },
+    {
+      "path": "data/part-087.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-redirect-catch",
+      "sha256": "02f4fe1b628baf9bc9bce9feb3a489d0946ef2fc0e6cbb132f94c5a7e330e814",
+      "git_blob_sha1": "afe44a974004c3d64d42fd189eb39bd2be533ee9",
+      "bytes": 667472
+    },
+    {
+      "path": "data/part-088.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-route-handler-method",
+      "sha256": "98e97cbb377247df1a2248bbec5b62c07374a47563a3277ba4e770e4f4113af0",
+      "git_blob_sha1": "7a79372b4ad195d275c0e235fdced329c4a159f0",
+      "bytes": 591472
+    },
+    {
+      "path": "data/part-089.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-request-body",
+      "sha256": "451c40301c0cfd93cc1c1c81fd0d5b9ab5b2134b10d8aebb2563e13f5112479d",
+      "git_blob_sha1": "1a5d16ce99de9fe36f32be8aef5c90f5009b66db",
+      "bytes": 766249
+    },
+    {
+      "path": "data/part-090.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-stale-client-array",
+      "sha256": "7c8e9ce50c4e661766972675c14ce38a3937968af26424ff4192c6c0f4520495",
+      "git_blob_sha1": "ffc0c78521070bbfe80c6040fb87323553ce41da",
+      "bytes": 632475
+    },
+    {
+      "path": "data/part-091.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-missing-keys",
+      "sha256": "5dba2f1a33d1155edf88af4c36df83b893fb8cb7ed6a060d3fdebe338c13af5b",
+      "git_blob_sha1": "68f6d5cc083ac88792d85d9705c22ea59d836fdc",
+      "bytes": 756729
+    },
+    {
+      "path": "data/part-092.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-link-navigation",
+      "sha256": "cd1b6ce2815062e95a8b9e168c816330a392c413eff27b9253d77bcd241ca0d9",
+      "git_blob_sha1": "61bf82affc6a258729be9f5667f5513588d60c70",
+      "bytes": 671972
+    },
+    {
+      "path": "data/part-093.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-use-searchparams-suspense",
+      "sha256": "7980dcc7f461ef2997b557685c5403bdf8ce99ba4f109fdd00156a93411ed644",
+      "git_blob_sha1": "b4055eeeda7322cf2a057aa30ab3e21fc0d7bd86",
+      "bytes": 770472
+    },
+    {
+      "path": "data/part-094.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-dynamic-client-import",
+      "sha256": "4a2276453f6dbb06eba263a45a667a0068e61102c43c3cfde76ab146273bc7ae",
+      "git_blob_sha1": "1a28582954d3ab4cfbf7cf47f79886047057339b",
+      "bytes": 842229
+    },
+    {
+      "path": "data/part-095.jsonl",
+      "records": 500,
+      "family": "nextjs-fix-runtime-config",
+      "sha256": "7bcd3a95133aa9860c98d8a89fee120faff8ee2f86494e9481aec6d968b59de9",
+      "git_blob_sha1": "d5b5080e8f5709282aa55aa20a31546f13f1a6b5",
+      "bytes": 644221
+    },
+    {
+      "path": "data/part-096.jsonl",
+      "records": 500,
+      "family": "nextjs-test-route-handler",
+      "sha256": "b06fbbb759fa7a179e2517a0ea59f687be799e96e3a9c22e38f469afd9f39911",
+      "git_blob_sha1": "2203dbf4b9a79d5781ba95f45ad91da6c2ee34a0",
+      "bytes": 942636
+    },
+    {
+      "path": "data/part-097.jsonl",
+      "records": 500,
+      "family": "nextjs-test-playwright-navigation",
+      "sha256": "b2973915daeeebdcd4252910096b2e371d938fff3fc00f96e3e6bf1e89fc126d",
+      "git_blob_sha1": "040cb78bf750032f9e2aaa997c0791bc1dc4fbd9",
+      "bytes": 1039042
+    },
+    {
+      "path": "data/part-098.jsonl",
+      "records": 500,
+      "family": "nextjs-test-playwright-preview",
+      "sha256": "1c65cee416e393539f485016067418371188bfc894ae5d26c3183f41e24918ba",
+      "git_blob_sha1": "28e0fd421ca71dbb8d68c01883f7724092d1d990",
+      "bytes": 908899
+    },
+    {
+      "path": "data/part-099.jsonl",
+      "records": 500,
+      "family": "nextjs-test-playwright-api",
+      "sha256": "1390022ed94f86719f0694fc2141f4af01e4574ad475520edfabf3e813a2a54c",
+      "git_blob_sha1": "fe5fc43c9bae7828d2784656fcd3e4b404e814ae",
+      "bytes": 896271
+    },
+    {
+      "path": "data/part-100.jsonl",
+      "records": 500,
+      "family": "nextjs-debug-server-env",
+      "sha256": "2ac809abb8618f8909fb57fc25522b007288cbe61d8f1193796c7d42a6720eec",
+      "git_blob_sha1": "0444d1296b3f292f215effcb80d30c7ebfa5074c",
+      "bytes": 790028
+    }
+  ],
+  "category_counts": {
+    "coding": 42500,
+    "debugging_deployment": 7500
+  },
+  "difficulty_counts": {
+    "medium": 33000,
+    "easy": 11500,
+    "hard": 5500
+  },
+  "total_bytes": 76846157
+}
